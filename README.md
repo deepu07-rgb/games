@@ -1,0 +1,71 @@
+# Games
+
+Eight Windows games developed by Neeraj Purohit. They are free to play. Commercial use is prohibited.
+
+The games are not signed with a Windows certificate, so Windows may show a warning the first time. Each game's page explains what to do.
+
+### [Himachal Rider](himachal-rider/README.md)
+
+[![Himachal Rider](himachal-rider/screenshots/himachal-rider-03.jpg)](himachal-rider/README.md)
+
+Race scooters, motorcycles and cycles through the mountains of Himachal.
+
+[Download for Windows](https://github.com/deepu07-rgb/games/releases/download/v1.0/Himachal-Rider-Racing-Adventure.zip) (117.1 MB) · [How to play and install](himachal-rider/README.md)
+
+### [Kayal Rush](kayal-rush/README.md)
+
+[![Kayal Rush](kayal-rush/screenshots/kayal-rush-03.jpg)](kayal-rush/README.md)
+
+Snake-boat racing on Kerala's backwaters.
+
+[Download for Windows](https://github.com/deepu07-rgb/games/releases/download/v1.0/Kayal-Rush.zip) (115.1 MB) · [How to play and install](kayal-rush/README.md)
+
+### [Rajasthani Mayhem](rajasthani-mayhem/README.md)
+
+[![Rajasthani Mayhem](rajasthani-mayhem/screenshots/rajasthani-mayhem-02.jpg)](rajasthani-mayhem/README.md)
+
+A 25-level run through the bazaars of Rajasthan.
+
+[Download for Windows](https://github.com/deepu07-rgb/games/releases/download/v1.0/Rajasthani-Mayhem.zip) (112.8 MB) · [How to play and install](rajasthani-mayhem/README.md)
+
+### [Rishikesh Rafting Fun](rishikesh-rafting-fun/README.md)
+
+[![Rishikesh Rafting Fun](rishikesh-rafting-fun/screenshots/rishikesh-rafting-fun-03.jpg)](rishikesh-rafting-fun/README.md)
+
+Race the river and reach the ghat before the evening aarti.
+
+[Download for Windows](https://github.com/deepu07-rgb/games/releases/download/v1.0/Rishikesh-Rafting-Fun.zip) (108.6 MB) · [How to play and install](rishikesh-rafting-fun/README.md)
+
+### [Last Island](last-island/README.md)
+
+[![Last Island](last-island/screenshots/last-island-01.jpg)](last-island/README.md)
+
+A turn-based race to escape a sinking island.
+
+[Download for Windows](https://github.com/deepu07-rgb/games/releases/download/v1.0/Last-Island.zip) (45.7 MB) · [How to play and install](last-island/README.md)
+
+### [Snakes and Ladders Quest](snakes-and-ladders-quest/README.md)
+
+[![Snakes and Ladders Quest](snakes-and-ladders-quest/screenshots/snakes-and-ladders-quest-02.jpg)](snakes-and-ladders-quest/README.md)
+
+The classic board game with choices, powers and a Snake King.
+
+[Download for Windows](https://github.com/deepu07-rgb/games/releases/download/v1.0/Snakes-and-Ladders-Quest-Windows.zip) (38.9 MB) · [How to play and install](snakes-and-ladders-quest/README.md)
+
+### [Tile Runner](tile-runner/README.md)
+
+[![Tile Runner](tile-runner/screenshots/tile-runner-01.jpg)](tile-runner/README.md)
+
+A platform adventure where matching tiles give you powers.
+
+[Download for Windows](https://github.com/deepu07-rgb/games/releases/download/v1.0/Tile-Runner.zip) (103.3 MB) · [How to play and install](tile-runner/README.md)
+
+### [Aurelia: The Seven Letters](aurelia/README.md)
+
+[![Aurelia: The Seven Letters](aurelia/screenshots/aurelia-02.jpg)](aurelia/README.md)
+
+A story adventure of airships, puzzles and seven lost letters.
+
+[Download for Windows](https://github.com/deepu07-rgb/games/releases/download/v1.0/Aurelia-Game-Setup.exe) (82.9 MB) · [How to play and install](aurelia/README.md)
+
+Website: [neerajpurohit.in](https://neerajpurohit.in)
