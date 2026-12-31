@@ -21,14 +21,16 @@ Developed by Neeraj Purohit.
 
 ## Download for Windows
 
-**[Download Last Island](https://github.com/deepu07-rgb/games/releases/download/v1.0/Last-Island.zip)**
+**[Download Last Island](https://github.com/deepu07-rgb/games/releases/download/v1.0/Last-Island-Setup.exe)**
+
+**Nothing else to install.** This one .exe file holds the whole game, so you do not need Godot or any other program.
 
 | | |
 |---|---|
-| File | `Last-Island.zip` |
-| Size | 45.7 MB (45,706,609 bytes) |
+| File | `Last-Island-Setup.exe` |
+| Size | 45.7 MB (45,736,078 bytes) |
 | Version | 1.0.0 |
-| SHA-256 | `ca9517ea84453ec7d2f5060fbd37aaf8acc4b20a45bc95ba33dffc3c0b65e808` |
+| SHA-256 | `52b2267931cfa34052e9bb2ec2c97bd7747dade078fd8ce0971ccffb3f7e6014` |
 
 ## How to play
 
@@ -48,13 +50,12 @@ The in-game "How to play" has 8 short pages.
 
 ## Install and start
 
-1. Click the download link. The file is called **Last-Island.zip**.
-2. Open your Downloads folder, right-click the file, choose **Extract All**, then click **Extract**.
-3. In the folder that opens, double-click **Last-Island-Setup.exe**.
-4. If Windows shows a blue "Windows protected your PC" message, see the note below.
-5. Click **Next**. Read the licence, tick **I accept the terms of the License Agreement**, and click **Next**.
-6. On the next two screens you can leave everything as it is. Click **Next**, then **Install**.
-7. When it is done, leave **Play now** ticked and click **Finish**. Later, start the game from the Start menu or the desktop shortcut.
+1. Click the download link. The file is called **Last-Island-Setup.exe**.
+2. Open your Downloads folder and double-click **Last-Island-Setup.exe**.
+3. If Windows shows a blue "Windows protected your PC" message, see the note below.
+4. Click **Next**. Read the licence, tick **I accept the terms of the License Agreement**, and click **Next**.
+5. On the next two screens you can leave everything as it is. Click **Next**, then **Install**.
+6. When it is done, leave **Play now** ticked and click **Finish**. Later, start the game from the Start menu or the desktop shortcut.
 
 You do not need an administrator password. The game installs only for your Windows account.
 
@@ -73,7 +74,7 @@ Your browser may also say the file is not commonly downloaded. Choose **Keep**. 
 To check the file yourself, open PowerShell in your Downloads folder and run the line below. The result should match the SHA-256 above.
 
 ```powershell
-Get-FileHash ".\Last-Island.zip"
+Get-FileHash ".\Last-Island-Setup.exe"
 ```
 
 ### Remove the game

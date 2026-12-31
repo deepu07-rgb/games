@@ -21,14 +21,16 @@ Developed by Neeraj Purohit.
 
 ## Download for Windows
 
-**[Download Tile Runner](https://github.com/deepu07-rgb/games/releases/download/v1.0/Tile-Runner.zip)**
+**[Download Tile Runner](https://github.com/deepu07-rgb/games/releases/download/v1.0/Tile-Runner-Setup.exe)**
+
+**Nothing else to install.** This one .exe file holds the whole game, so you do not need Godot or any other program.
 
 | | |
 |---|---|
-| File | `Tile-Runner.zip` |
-| Size | 103.3 MB (103,256,838 bytes) |
+| File | `Tile-Runner-Setup.exe` |
+| Size | 103.3 MB (103,253,336 bytes) |
 | Version | 1.0.0 |
-| SHA-256 | `d9fad320ba2e36f712287b5655521e7dec2acb9a915c9fdb9f728d2eb14592ae` |
+| SHA-256 | `e23f7960ae8e19ed5b815a56f41f027f56754773f5890881693d7d4d51b3abf7` |
 
 ## How to play
 
@@ -53,13 +55,12 @@ Keys can be changed in Settings. When you play alone, both sets of keys move you
 
 ## Install and start
 
-1. Click the download link. The file is called **Tile-Runner.zip**.
-2. Open your Downloads folder, right-click the file, choose **Extract All**, then click **Extract**.
-3. In the folder that opens, double-click **Tile-Runner-Setup.exe**.
-4. If Windows shows a blue "Windows protected your PC" message, see the note below.
-5. Click **Next**. Read the licence, tick **I accept the terms of the License Agreement**, and click **Next**.
-6. On the next two screens you can leave everything as it is. Click **Next**, then **Install**.
-7. When it is done, leave **Play now** ticked and click **Finish**. Later, start the game from the Start menu or the desktop shortcut.
+1. Click the download link. The file is called **Tile-Runner-Setup.exe**.
+2. Open your Downloads folder and double-click **Tile-Runner-Setup.exe**.
+3. If Windows shows a blue "Windows protected your PC" message, see the note below.
+4. Click **Next**. Read the licence, tick **I accept the terms of the License Agreement**, and click **Next**.
+5. On the next two screens you can leave everything as it is. Click **Next**, then **Install**.
+6. When it is done, leave **Play now** ticked and click **Finish**. Later, start the game from the Start menu or the desktop shortcut.
 
 You do not need an administrator password. The game installs only for your Windows account.
 
@@ -78,7 +79,7 @@ Your browser may also say the file is not commonly downloaded. Choose **Keep**. 
 To check the file yourself, open PowerShell in your Downloads folder and run the line below. The result should match the SHA-256 above.
 
 ```powershell
-Get-FileHash ".\Tile-Runner.zip"
+Get-FileHash ".\Tile-Runner-Setup.exe"
 ```
 
 ### Remove the game

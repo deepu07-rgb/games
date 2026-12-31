@@ -13,6 +13,8 @@ Eight Windows games developed by Neeraj Purohit.
 >
 > Copyright © 2026 Neeraj Purohit. The full licence agreement is shown when you install a game, and it applies if anything here differs.
 
+**Nothing else to install.** Each download is one .exe file that holds the whole game. You do not need Godot or any other program.
+
 The games are not signed with a Windows certificate, so Windows may show a warning the first time. Each game's page explains what to do.
 
 ### [Himachal Rider](himachal-rider/README.md)
@@ -21,7 +23,7 @@ The games are not signed with a Windows certificate, so Windows may show a warni
 
 Race scooters, motorcycles and cycles through the mountains of Himachal.
 
-[Download for Windows](https://github.com/deepu07-rgb/games/releases/download/v1.0/Himachal-Rider-Racing-Adventure.zip) (117.1 MB) · [How to play and install](himachal-rider/README.md)
+[Download for Windows](https://github.com/deepu07-rgb/games/releases/download/v1.0/Himachal-Rider-Setup-v1.2.exe) (117.1 MB) · [How to play and install](himachal-rider/README.md)
 
 ### [Kayal Rush](kayal-rush/README.md)
 
@@ -29,7 +31,7 @@ Race scooters, motorcycles and cycles through the mountains of Himachal.
 
 Snake-boat racing on Kerala's backwaters.
 
-[Download for Windows](https://github.com/deepu07-rgb/games/releases/download/v1.0/Kayal-Rush.zip) (115.1 MB) · [How to play and install](kayal-rush/README.md)
+[Download for Windows](https://github.com/deepu07-rgb/games/releases/download/v1.0/Kayal-Rush-Setup.exe) (115.1 MB) · [How to play and install](kayal-rush/README.md)
 
 ### [Rajasthani Mayhem](rajasthani-mayhem/README.md)
 
@@ -37,7 +39,7 @@ Snake-boat racing on Kerala's backwaters.
 
 A 25-level run through the bazaars of Rajasthan.
 
-[Download for Windows](https://github.com/deepu07-rgb/games/releases/download/v1.0/Rajasthani-Mayhem.zip) (112.8 MB) · [How to play and install](rajasthani-mayhem/README.md)
+[Download for Windows](https://github.com/deepu07-rgb/games/releases/download/v1.0/Rajasthani-Mayhem-Setup.exe) (112.8 MB) · [How to play and install](rajasthani-mayhem/README.md)
 
 ### [Rishikesh Rafting Fun](rishikesh-rafting-fun/README.md)
 
@@ -45,7 +47,7 @@ A 25-level run through the bazaars of Rajasthan.
 
 Race the river and reach the ghat before the evening aarti.
 
-[Download for Windows](https://github.com/deepu07-rgb/games/releases/download/v1.0/Rishikesh-Rafting-Fun.zip) (108.6 MB) · [How to play and install](rishikesh-rafting-fun/README.md)
+[Download for Windows](https://github.com/deepu07-rgb/games/releases/download/v1.0/Rishikesh-Rafting-Fun-Setup-v1.0.exe) (108.6 MB) · [How to play and install](rishikesh-rafting-fun/README.md)
 
 ### [Last Island](last-island/README.md)
 
@@ -53,7 +55,7 @@ Race the river and reach the ghat before the evening aarti.
 
 A turn-based race to escape a sinking island.
 
-[Download for Windows](https://github.com/deepu07-rgb/games/releases/download/v1.0/Last-Island.zip) (45.7 MB) · [How to play and install](last-island/README.md)
+[Download for Windows](https://github.com/deepu07-rgb/games/releases/download/v1.0/Last-Island-Setup.exe) (45.7 MB) · [How to play and install](last-island/README.md)
 
 ### [Snakes and Ladders Quest](snakes-and-ladders-quest/README.md)
 
@@ -61,7 +63,7 @@ A turn-based race to escape a sinking island.
 
 The classic board game with choices, powers and a Snake King.
 
-[Download for Windows](https://github.com/deepu07-rgb/games/releases/download/v1.0/Snakes-and-Ladders-Quest-Windows.zip) (38.9 MB) · [How to play and install](snakes-and-ladders-quest/README.md)
+[Download for Windows](https://github.com/deepu07-rgb/games/releases/download/v1.0/Snakes-and-Ladders-Quest-Setup.exe) (39.0 MB) · [How to play and install](snakes-and-ladders-quest/README.md)
 
 ### [Tile Runner](tile-runner/README.md)
 
@@ -69,7 +71,7 @@ The classic board game with choices, powers and a Snake King.
 
 A platform adventure where matching tiles give you powers.
 
-[Download for Windows](https://github.com/deepu07-rgb/games/releases/download/v1.0/Tile-Runner.zip) (103.3 MB) · [How to play and install](tile-runner/README.md)
+[Download for Windows](https://github.com/deepu07-rgb/games/releases/download/v1.0/Tile-Runner-Setup.exe) (103.3 MB) · [How to play and install](tile-runner/README.md)
 
 ### [Aurelia: The Seven Letters](aurelia/README.md)
 

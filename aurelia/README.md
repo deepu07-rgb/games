@@ -23,6 +23,8 @@ Developed by Neeraj Purohit.
 
 **[Download Aurelia: The Seven Letters](https://github.com/deepu07-rgb/games/releases/download/v1.0/Aurelia-Game-Setup.exe)**
 
+**Nothing else to install.** This one .exe file holds the whole game, so you do not need Godot or any other program.
+
 | | |
 |---|---|
 | File | `Aurelia-Game-Setup.exe` |

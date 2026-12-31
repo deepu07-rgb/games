@@ -21,14 +21,16 @@ Developed by Neeraj Purohit.
 
 ## Download for Windows
 
-**[Download Kayal Rush](https://github.com/deepu07-rgb/games/releases/download/v1.0/Kayal-Rush.zip)**
+**[Download Kayal Rush](https://github.com/deepu07-rgb/games/releases/download/v1.0/Kayal-Rush-Setup.exe)**
+
+**Nothing else to install.** This one .exe file holds the whole game, so you do not need any other program.
 
 | | |
 |---|---|
-| File | `Kayal-Rush.zip` |
-| Size | 115.1 MB (115,053,543 bytes) |
+| File | `Kayal-Rush-Setup.exe` |
+| Size | 115.1 MB (115,053,353 bytes) |
 | Version | 2.0.0 |
-| SHA-256 | `0416c1cd6f5fb7930d6262796ccce5897ad3bb0b9605aeb6631932f4cbd0daf4` |
+| SHA-256 | `b864656ac588cfe447403e5da1800eb177467e8852d02626bd56de6ef2d5c842` |
 
 ## How to play
 
@@ -55,13 +57,12 @@ Two players can share a keyboard and a controller, or use two controllers.
 
 ## Install and start
 
-1. Click the download link. The file is called **Kayal-Rush.zip**.
-2. Open your Downloads folder, right-click the file, choose **Extract All**, then click **Extract**.
-3. In the folder that opens, double-click **Kayal-Rush-Setup.exe**.
-4. If Windows shows a blue "Windows protected your PC" message, see the note below.
-5. Click **Next**. Read the licence, tick **I accept the terms of the License Agreement**, and click **Next**.
-6. On the next two screens you can leave everything as it is. Click **Next**, then **Install**.
-7. When it is done, leave **Play now** ticked and click **Finish**. Later, start the game from the Start menu or the desktop shortcut.
+1. Click the download link. The file is called **Kayal-Rush-Setup.exe**.
+2. Open your Downloads folder and double-click **Kayal-Rush-Setup.exe**.
+3. If Windows shows a blue "Windows protected your PC" message, see the note below.
+4. Click **Next**. Read the licence, tick **I accept the terms of the License Agreement**, and click **Next**.
+5. On the next two screens you can leave everything as it is. Click **Next**, then **Install**.
+6. When it is done, leave **Play now** ticked and click **Finish**. Later, start the game from the Start menu or the desktop shortcut.
 
 You do not need an administrator password. The game installs only for your Windows account.
 
@@ -80,7 +81,7 @@ Your browser may also say the file is not commonly downloaded. Choose **Keep**. 
 To check the file yourself, open PowerShell in your Downloads folder and run the line below. The result should match the SHA-256 above.
 
 ```powershell
-Get-FileHash ".\Kayal-Rush.zip"
+Get-FileHash ".\Kayal-Rush-Setup.exe"
 ```
 
 ### Remove the game
@@ -98,6 +99,8 @@ Tested on a Windows 11 laptop with 16 GB of memory and an NVIDIA GeForce RTX 305
 ![Kayal Rush screenshot](screenshots/kayal-rush-04.jpg)
 ![Kayal Rush screenshot](screenshots/kayal-rush-05.jpg)
 ![Kayal Rush screenshot](screenshots/kayal-rush-02.jpg)
+![Kayal Rush screenshot](screenshots/kayal-rush-06.jpg)
+![Kayal Rush screenshot](screenshots/kayal-rush-07.jpg)
 
 ## Credits
 

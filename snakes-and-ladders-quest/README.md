@@ -21,14 +21,16 @@ Developed by Neeraj Purohit.
 
 ## Download for Windows
 
-**[Download Snakes and Ladders Quest](https://github.com/deepu07-rgb/games/releases/download/v1.0/Snakes-and-Ladders-Quest-Windows.zip)**
+**[Download Snakes and Ladders Quest](https://github.com/deepu07-rgb/games/releases/download/v1.0/Snakes-and-Ladders-Quest-Setup.exe)**
+
+**Nothing else to install.** This one .exe file holds the whole game, so you do not need Godot or any other program.
 
 | | |
 |---|---|
-| File | `Snakes-and-Ladders-Quest-Windows.zip` |
-| Size | 38.9 MB (38,924,278 bytes) |
+| File | `Snakes-and-Ladders-Quest-Setup.exe` |
+| Size | 39.0 MB (38,953,488 bytes) |
 | Version | 1.0.0 |
-| SHA-256 | `37fa189261ca295840038d3b9a1fb3ca2a6caffb635f219376ef580cba87cbf7` |
+| SHA-256 | `09a676881a013285f03844a064eea7b3febbd7e3dc22a084cb93b01e83c3bf3c` |
 
 ## How to play
 
@@ -48,13 +50,12 @@ The ? button in the match opens the full guide.
 
 ## Install and start
 
-1. Click the download link. The file is called **Snakes-and-Ladders-Quest-Windows.zip**.
-2. Open your Downloads folder, right-click the file, choose **Extract All**, then click **Extract**.
-3. In the folder that opens, double-click **Snakes-and-Ladders-Quest-Setup.exe**.
-4. If Windows shows a blue "Windows protected your PC" message, see the note below.
-5. Click **Next**. Read the licence, tick **I accept the terms of the License Agreement**, and click **Next**.
-6. On the next two screens you can leave everything as it is. Click **Next**, then **Install**.
-7. When it is done, leave **Play now** ticked and click **Finish**. Later, start the game from the Start menu or the desktop shortcut.
+1. Click the download link. The file is called **Snakes-and-Ladders-Quest-Setup.exe**.
+2. Open your Downloads folder and double-click **Snakes-and-Ladders-Quest-Setup.exe**.
+3. If Windows shows a blue "Windows protected your PC" message, see the note below.
+4. Click **Next**. Read the licence, tick **I accept the terms of the License Agreement**, and click **Next**.
+5. On the next two screens you can leave everything as it is. Click **Next**, then **Install**.
+6. When it is done, leave **Play now** ticked and click **Finish**. Later, start the game from the Start menu or the desktop shortcut.
 
 You do not need an administrator password. The game installs only for your Windows account.
 
@@ -73,7 +74,7 @@ Your browser may also say the file is not commonly downloaded. Choose **Keep**. 
 To check the file yourself, open PowerShell in your Downloads folder and run the line below. The result should match the SHA-256 above.
 
 ```powershell
-Get-FileHash ".\Snakes-and-Ladders-Quest-Windows.zip"
+Get-FileHash ".\Snakes-and-Ladders-Quest-Setup.exe"
 ```
 
 ### Remove the game

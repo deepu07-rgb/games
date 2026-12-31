@@ -21,14 +21,16 @@ Developed by Neeraj Purohit.
 
 ## Download for Windows
 
-**[Download Rishikesh Rafting Fun](https://github.com/deepu07-rgb/games/releases/download/v1.0/Rishikesh-Rafting-Fun.zip)**
+**[Download Rishikesh Rafting Fun](https://github.com/deepu07-rgb/games/releases/download/v1.0/Rishikesh-Rafting-Fun-Setup-v1.0.exe)**
+
+**Nothing else to install.** This one .exe file holds the whole game, so you do not need any other program.
 
 | | |
 |---|---|
-| File | `Rishikesh-Rafting-Fun.zip` |
-| Size | 108.6 MB (108,639,462 bytes) |
+| File | `Rishikesh-Rafting-Fun-Setup-v1.0.exe` |
+| Size | 108.6 MB (108,647,385 bytes) |
 | Version | 1.0.0 |
-| SHA-256 | `850b889a4364d0cce042cfb1f05f43830674efb4cfd9dec1b52cb84f4951cb11` |
+| SHA-256 | `ebf0a3508837ca4753ba6ac934c1636379e9a6408bd9cde6625f2170d3d2a926` |
 
 ## How to play
 
@@ -53,13 +55,12 @@ On a phone, use the on-screen buttons.
 
 ## Install and start
 
-1. Click the download link. The file is called **Rishikesh-Rafting-Fun.zip**.
-2. Open your Downloads folder, right-click the file, choose **Extract All**, then click **Extract**.
-3. In the folder that opens, double-click **Rishikesh-Rafting-Fun-Setup-v1.0.exe**.
-4. If Windows shows a blue "Windows protected your PC" message, see the note below.
-5. Click **Next**. Read the licence, tick **I accept the terms of the License Agreement**, and click **Next**.
-6. On the next two screens you can leave everything as it is. Click **Next**, then **Install**.
-7. When it is done, leave **Play now** ticked and click **Finish**. Later, start the game from the Start menu or the desktop shortcut.
+1. Click the download link. The file is called **Rishikesh-Rafting-Fun-Setup-v1.0.exe**.
+2. Open your Downloads folder and double-click **Rishikesh-Rafting-Fun-Setup-v1.0.exe**.
+3. If Windows shows a blue "Windows protected your PC" message, see the note below.
+4. Click **Next**. Read the licence, tick **I accept the terms of the License Agreement**, and click **Next**.
+5. On the next two screens you can leave everything as it is. Click **Next**, then **Install**.
+6. When it is done, leave **Play now** ticked and click **Finish**. Later, start the game from the Start menu or the desktop shortcut.
 
 You do not need an administrator password. The game installs only for your Windows account.
 
@@ -78,7 +79,7 @@ Your browser may also say the file is not commonly downloaded. Choose **Keep**. 
 To check the file yourself, open PowerShell in your Downloads folder and run the line below. The result should match the SHA-256 above.
 
 ```powershell
-Get-FileHash ".\Rishikesh-Rafting-Fun.zip"
+Get-FileHash ".\Rishikesh-Rafting-Fun-Setup-v1.0.exe"
 ```
 
 ### Remove the game

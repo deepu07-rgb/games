@@ -21,14 +21,16 @@ Developed by Neeraj Purohit.
 
 ## Download for Windows
 
-**[Download Himachal Rider](https://github.com/deepu07-rgb/games/releases/download/v1.0/Himachal-Rider-Racing-Adventure.zip)**
+**[Download Himachal Rider](https://github.com/deepu07-rgb/games/releases/download/v1.0/Himachal-Rider-Setup-v1.2.exe)**
+
+**Nothing else to install.** This one .exe file holds the whole game, so you do not need any other program.
 
 | | |
 |---|---|
-| File | `Himachal-Rider-Racing-Adventure.zip` |
-| Size | 117.1 MB (117,105,211 bytes) |
+| File | `Himachal-Rider-Setup-v1.2.exe` |
+| Size | 117.1 MB (117,110,758 bytes) |
 | Version | 1.2.0 |
-| SHA-256 | `360628ba3c0073512348183428b4e6b4c2109dcb4a07b3caaefc71505aed2adb` |
+| SHA-256 | `99c23d8ff3e6970c577dee019d5368b8b789054420d65d52f9f81472650f642a` |
 
 ## How to play
 
@@ -56,13 +58,12 @@ Keys can be changed in Settings. On a phone, use the on-screen buttons.
 
 ## Install and start
 
-1. Click the download link. The file is called **Himachal-Rider-Racing-Adventure.zip**.
-2. Open your Downloads folder, right-click the file, choose **Extract All**, then click **Extract**.
-3. In the folder that opens, double-click **Himachal-Rider-Setup-v1.2.exe**.
-4. If Windows shows a blue "Windows protected your PC" message, see the note below.
-5. Click **Next**. Read the licence, tick **I accept the terms of the License Agreement**, and click **Next**.
-6. On the next two screens you can leave everything as it is. Click **Next**, then **Install**.
-7. When it is done, leave **Play now** ticked and click **Finish**. Later, start the game from the Start menu or the desktop shortcut.
+1. Click the download link. The file is called **Himachal-Rider-Setup-v1.2.exe**.
+2. Open your Downloads folder and double-click **Himachal-Rider-Setup-v1.2.exe**.
+3. If Windows shows a blue "Windows protected your PC" message, see the note below.
+4. Click **Next**. Read the licence, tick **I accept the terms of the License Agreement**, and click **Next**.
+5. On the next two screens you can leave everything as it is. Click **Next**, then **Install**.
+6. When it is done, leave **Play now** ticked and click **Finish**. Later, start the game from the Start menu or the desktop shortcut.
 
 You do not need an administrator password. The game installs only for your Windows account.
 
@@ -81,7 +82,7 @@ Your browser may also say the file is not commonly downloaded. Choose **Keep**. 
 To check the file yourself, open PowerShell in your Downloads folder and run the line below. The result should match the SHA-256 above.
 
 ```powershell
-Get-FileHash ".\Himachal-Rider-Racing-Adventure.zip"
+Get-FileHash ".\Himachal-Rider-Setup-v1.2.exe"
 ```
 
 ### Remove the game
@@ -99,6 +100,8 @@ Tested on a Windows 11 laptop with 16 GB of memory and an NVIDIA GeForce RTX 305
 ![Himachal Rider screenshot](screenshots/himachal-rider-04.jpg)
 ![Himachal Rider screenshot](screenshots/himachal-rider-05.jpg)
 ![Himachal Rider screenshot](screenshots/himachal-rider-02.jpg)
+![Himachal Rider screenshot](screenshots/himachal-rider-06.jpg)
+![Himachal Rider screenshot](screenshots/himachal-rider-07.jpg)
 
 ## Credits
 

@@ -21,14 +21,16 @@ Developed by Neeraj Purohit.
 
 ## Download for Windows
 
-**[Download Rajasthani Mayhem](https://github.com/deepu07-rgb/games/releases/download/v1.0/Rajasthani-Mayhem.zip)**
+**[Download Rajasthani Mayhem](https://github.com/deepu07-rgb/games/releases/download/v1.0/Rajasthani-Mayhem-Setup.exe)**
+
+**Nothing else to install.** This one .exe file holds the whole game, so you do not need any other program.
 
 | | |
 |---|---|
-| File | `Rajasthani-Mayhem.zip` |
-| Size | 112.8 MB (112,818,856 bytes) |
+| File | `Rajasthani-Mayhem-Setup.exe` |
+| Size | 112.8 MB (112,815,202 bytes) |
 | Version | 1.0.0 |
-| SHA-256 | `4035771099c162398666dbe8707f3c4c588b862cc634db3ae237bcc589c85eba` |
+| SHA-256 | `7a870ffe6c7717b4d24a5b49a9e0c368db87f4c7f7bc3f40fe2b05d0a254b288` |
 
 ## How to play
 
@@ -55,13 +57,12 @@ Keys can be changed in Settings. On a phone, use the on-screen buttons.
 
 ## Install and start
 
-1. Click the download link. The file is called **Rajasthani-Mayhem.zip**.
-2. Open your Downloads folder, right-click the file, choose **Extract All**, then click **Extract**.
-3. In the folder that opens, double-click **Rajasthani-Mayhem-Setup.exe**.
-4. If Windows shows a blue "Windows protected your PC" message, see the note below.
-5. Click **Next**. Read the licence, tick **I accept the terms of the License Agreement**, and click **Next**.
-6. On the next two screens you can leave everything as it is. Click **Next**, then **Install**.
-7. When it is done, leave **Play now** ticked and click **Finish**. Later, start the game from the Start menu or the desktop shortcut.
+1. Click the download link. The file is called **Rajasthani-Mayhem-Setup.exe**.
+2. Open your Downloads folder and double-click **Rajasthani-Mayhem-Setup.exe**.
+3. If Windows shows a blue "Windows protected your PC" message, see the note below.
+4. Click **Next**. Read the licence, tick **I accept the terms of the License Agreement**, and click **Next**.
+5. On the next two screens you can leave everything as it is. Click **Next**, then **Install**.
+6. When it is done, leave **Play now** ticked and click **Finish**. Later, start the game from the Start menu or the desktop shortcut.
 
 You do not need an administrator password. The game installs only for your Windows account.
 
@@ -80,7 +81,7 @@ Your browser may also say the file is not commonly downloaded. Choose **Keep**. 
 To check the file yourself, open PowerShell in your Downloads folder and run the line below. The result should match the SHA-256 above.
 
 ```powershell
-Get-FileHash ".\Rajasthani-Mayhem.zip"
+Get-FileHash ".\Rajasthani-Mayhem-Setup.exe"
 ```
 
 ### Remove the game
@@ -97,6 +98,9 @@ Tested on a Windows 11 laptop with 16 GB of memory and an NVIDIA GeForce RTX 305
 
 ![Rajasthani Mayhem screenshot](screenshots/rajasthani-mayhem-03.jpg)
 ![Rajasthani Mayhem screenshot](screenshots/rajasthani-mayhem-04.jpg)
+![Rajasthani Mayhem screenshot](screenshots/rajasthani-mayhem-05.jpg)
+![Rajasthani Mayhem screenshot](screenshots/rajasthani-mayhem-06.jpg)
+![Rajasthani Mayhem screenshot](screenshots/rajasthani-mayhem-07.jpg)
 
 ## Credits
 
