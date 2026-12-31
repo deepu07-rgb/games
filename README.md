@@ -1,6 +1,17 @@
 # Games
 
-Eight Windows games developed by Neeraj Purohit. They are free to play. Commercial use is prohibited.
+Eight Windows games developed by Neeraj Purohit.
+
+> **Freeware. Commercial use is strictly prohibited.**
+>
+> - These games are free to download and play for personal, non-commercial use.
+> - You may not sell or rent the games, charge for access, or use the games to earn money, including through advertising or paid events.
+> - You may not change the games, publish changed versions, remove the credits or present the games as your own work.
+> - You may pass on the original, unchanged installer free of charge, together with its licence agreement.
+> - Parts made by others keep their own licences, listed in the credits on each game's page.
+> - Provided as is, without warranty, as far as the law allows.
+>
+> Copyright © 2026 Neeraj Purohit. The full licence agreement is shown when you install a game, and it applies if anything here differs.
 
 The games are not signed with a Windows certificate, so Windows may show a warning the first time. Each game's page explains what to do.
 

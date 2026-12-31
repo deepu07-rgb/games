@@ -4,7 +4,18 @@
 
 Aurelia is a single-player story adventure set among floating islands. Captain Orin has one airship, a broken mill and no news from his daughter Nera, whose seven letters are scattered across the islands. Deliver the post, repair machines, fly your airship through the clouds, solve puzzles and gather evidence before the council votes on the future of the islands. There are several endings, and a Night Mail route opens after your first vote.
 
-Developed by Neeraj Purohit. Free to play. Commercial use is prohibited.
+Developed by Neeraj Purohit.
+
+> **Freeware. Commercial use is strictly prohibited.**
+>
+> - This game is free to download and play for personal, non-commercial use.
+> - You may not sell or rent the game, charge for access, or use the game to earn money, including through advertising or paid events.
+> - You may not change the game, publish changed versions, remove the credits or present the game as your own work.
+> - You may pass on the original, unchanged installer free of charge, together with its licence agreement.
+> - Parts made by others keep their own licences, listed under [Credits](#credits).
+> - Provided as is, without warranty, as far as the law allows.
+>
+> Copyright © 2026 Neeraj Purohit. The full licence agreement is shown when you install the game, and it applies if anything here differs.
 
 ![Aurelia: The Seven Letters](screenshots/aurelia-02.jpg)
 
@@ -80,7 +91,7 @@ Get-FileHash ".\Aurelia-Game-Setup.exe"
 
 ### Remove the game
 
-Open **Settings > Apps > Installed apps**, find **Aurelia - The Seven Letters**, click the three dots and choose **Uninstall**.
+Open **Settings > Apps > Installed apps**, find **Aurelia - The Seven Letters**, click the three dots and choose **Uninstall**. Saved journeys stay on your computer unless you delete them yourself.
 
 ## What your computer needs
 

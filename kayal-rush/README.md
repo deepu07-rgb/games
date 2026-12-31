@@ -4,7 +4,18 @@
 
 Kayal Rush puts you in charge of a rowing crew in a vallam kali, the boat races of Kerala. Race through five waterways, each with its own light and weather: Alappuzha on a bright afternoon, Aranmula at sunrise, Kasaragod in monsoon rain, Kochi at night and Kollam at sunset. Name your team, choose its colours, and race alone or with a second player on the same computer.
 
-Developed by Neeraj Purohit. Free to play. Commercial use is prohibited.
+Developed by Neeraj Purohit.
+
+> **Freeware. Commercial use is strictly prohibited.**
+>
+> - This game is free to download and play for personal, non-commercial use.
+> - You may not sell or rent the game, charge for access, or use the game to earn money, including through advertising or paid events.
+> - You may not change the game, publish changed versions, remove the credits or present the game as your own work.
+> - You may pass on the original, unchanged installer free of charge, together with its licence agreement.
+> - Parts made by others keep their own licences, listed under [Credits](#credits).
+> - Provided as is, without warranty, as far as the law allows.
+>
+> Copyright © 2026 Neeraj Purohit. The full licence agreement is shown when you install the game, and it applies if anything here differs.
 
 ![Kayal Rush](screenshots/kayal-rush-03.jpg)
 

@@ -4,7 +4,18 @@
 
 Rajasthani Mayhem is a 3D running game through painted streets and busy bazaars. There are 25 levels of 1,000 metres, and each is faster than the last. Jump over pots and hay, slide under saris and wooden beams, run along painted walls, and stay clear of cows, camels, carts, elephants and rickshaws. Collect marigolds to unlock more runners and clothes.
 
-Developed by Neeraj Purohit. Free to play. Commercial use is prohibited.
+Developed by Neeraj Purohit.
+
+> **Freeware. Commercial use is strictly prohibited.**
+>
+> - This game is free to download and play for personal, non-commercial use.
+> - You may not sell or rent the game, charge for access, or use the game to earn money, including through advertising or paid events.
+> - You may not change the game, publish changed versions, remove the credits or present the game as your own work.
+> - You may pass on the original, unchanged installer free of charge, together with its licence agreement.
+> - Parts made by others keep their own licences, listed under [Credits](#credits).
+> - Provided as is, without warranty, as far as the law allows.
+>
+> Copyright © 2026 Neeraj Purohit. The full licence agreement is shown when you install the game, and it applies if anything here differs.
 
 ![Rajasthani Mayhem](screenshots/rajasthani-mayhem-02.jpg)
 

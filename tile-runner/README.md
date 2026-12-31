@@ -4,7 +4,18 @@
 
 Tile Runner is a side-scrolling platform game with 3D graphics for one or two players. Choose Rumi the red panda, Miko, Bodo or Tavi, each with their own move and strengths, and run, jump and fight through worlds that begin in the Bamboo Forest. Collect tiles as you go: two that match make a power, such as a bamboo bridge, fire, wings, a bubble or freezing snow. A king waits at the end of each world.
 
-Developed by Neeraj Purohit. Free to play. Commercial use is prohibited.
+Developed by Neeraj Purohit.
+
+> **Freeware. Commercial use is strictly prohibited.**
+>
+> - This game is free to download and play for personal, non-commercial use.
+> - You may not sell or rent the game, charge for access, or use the game to earn money, including through advertising or paid events.
+> - You may not change the game, publish changed versions, remove the credits or present the game as your own work.
+> - You may pass on the original, unchanged installer free of charge, together with its licence agreement.
+> - Parts made by others keep their own licences, listed under [Credits](#credits).
+> - Provided as is, without warranty, as far as the law allows.
+>
+> Copyright © 2026 Neeraj Purohit. The full licence agreement is shown when you install the game, and it applies if anything here differs.
 
 ![Tile Runner](screenshots/tile-runner-01.jpg)
 
