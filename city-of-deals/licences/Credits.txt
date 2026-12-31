@@ -1,0 +1,15 @@
+Original Blender geometry for the five façades, bridge, boardwalk and boats.
+Additional environment, market, clock, lighting and player marker geometry in Godot.
+The game uses Godot Engine. https://godotengine.org/license/
+Quaternius Downtown City MegaKit Standard, selected adapted buildings and textures, CC0.
+https://quaternius.itch.io/downtown-city-megakit
+Poly Haven, CC0. Café furniture, tea set, coffee cart, food and material maps.
+https://polyhaven.com/
+Grab3D, CC0. Adapted character rigs, cars, scooter, food, carts and shop props.
+https://grab3d.com/
+Additional street props, CC0. https://3dassets.dev/
+CC0 dedication https://creativecommons.org/publicdomain/zero/1.0/
+German Shepherd by vinish.dev. Optimized and converted for Godot.
+https://vinish.dev/free-3d-models/dogs
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Additional geometry for the Rivage board created in Blender and Godot.

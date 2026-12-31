@@ -1,6 +1,6 @@
 # Games
 
-Eight Windows games developed by Neeraj Purohit.
+Ten Windows games developed by Neeraj Purohit.
 
 > **Freeware. Commercial use is strictly prohibited.**
 >
@@ -80,5 +80,21 @@ A platform adventure where matching tiles give you powers.
 A story adventure of airships, puzzles and seven lost letters.
 
 [Download for Windows](https://github.com/deepu07-rgb/games/releases/download/v1.0/Aurelia-Game-Setup.exe) (82.9 MB) · [How to play and install](aurelia/README.md)
+
+### [Rajya: Five Forts](rajya-five-forts/README.md)
+
+[![Rajya: Five Forts](rajya-five-forts/screenshots/rajya-five-forts-01.jpg)](rajya-five-forts/README.md)
+
+A 3D board game of five Indian kings, a new kind of ludo.
+
+[Download for Windows](https://github.com/deepu07-rgb/games/releases/download/v1.0/Rajya-Five-Forts-Setup-v1.0.exe) (118.3 MB) · [How to play and install](rajya-five-forts/README.md)
+
+### [City of Deals: Rivage Edition](city-of-deals/README.md)
+
+[![City of Deals: Rivage Edition](city-of-deals/screenshots/city-of-deals-01.jpg)](city-of-deals/README.md)
+
+Buy, build and bargain your way around a 3D riverside city.
+
+[Download for Windows](https://github.com/deepu07-rgb/games/releases/download/v1.0/City-of-Deals-Rivage-Setup.exe) (104.0 MB) · [How to play and install](city-of-deals/README.md)
 
 Website: [neerajpurohit.in](https://neerajpurohit.in)
